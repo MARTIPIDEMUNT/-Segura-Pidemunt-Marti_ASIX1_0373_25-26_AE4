@@ -75,3 +75,30 @@ img {
     border: solid darkcyan 1px;
     border-radius: 5px;
 }
+
+/* Tabla base */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Bordes de la tabla */
+table, th, td {
+    border: 1px solid black;
+}
+
+/* Padding de las celdas */
+th, td {
+    padding: 10px;
+}
+
+/* Primera fila (encabezado) */
+tr:first-child {
+    background-color: lightgray;
+    font-weight: bold;
+}
+
+/* Filas alternas con fondo gris claro (#f0f0f0) */
+tr:nth-child(even) {
+    background-color: #f0f0f0;
+}
